@@ -1,0 +1,6 @@
+{
+  "title": "Verification Report",
+  "lizard": { "max_ccn": 10, "max_nloc": 80 },
+  "coverage": { "lines": 80, "functions": 80, "branches": 70, "mcdc": null },
+  "cppcheck": { "fail_on": ["error", "warning", "performance", "portability"] }
+}
